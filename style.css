@@ -1,0 +1,505 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+  color: #444;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* ================= LANDING PAGE ================= */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.hero span {
+  color: #e75480;
+  font-weight: 600;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 14px 28px;
+  border: none;
+  background: #e75480;
+  color: white;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(231, 84, 128, 0.4);
+}
+
+/* ================= SECTIONS ================= */
+
+.section {
+  padding: 70px 20px;
+}
+
+.section h2 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+.section p {
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ================= PHOTOS ================= */
+
+.photo {
+  width: 85%;
+  max-width: 320px;
+  border-radius: 22px;
+  margin: 25px 0;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= GALLERY ================= */
+
+.gallery {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  max-width: 700px;
+  margin: auto;
+}
+
+.gallery img,
+.gallery video {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= GIFT ================= */
+
+.gift {
+  font-size: 70px;
+  cursor: pointer;
+  margin: 25px 0;
+  transition: transform 0.3s ease;
+}
+
+.gift:hover {
+  transform: scale(1.1);
+}
+
+/* ================= REASONS ================= */
+
+.cards {
+  display: grid;
+  gap: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* ================= LETTER ================= */
+
+#letter {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.5rem;
+  white-space: pre-line;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ================= FINAL SECTION ================= */
+
+.final {
+  padding: 90px 20px;
+  background: linear-gradient(to top, #d9b3ff, #ffe6f0);
+}
+
+.final h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.final span {
+  display: block;
+  margin-top: 35px;
+  font-size: 1rem;
+}
+
+/* ================= VISIBILITY & ANIMATIONS ================= */
+
+.hidden {
+  display: none;
+}
+
+.fade-in {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.fade-out {
+  animation: fadeOut 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .section h2 {
+    font-size: 1.8rem;
+  }
+
+  #letter {
+    font-size: 1.3rem;
+  }
+}
+/* ===== STORY CLICK ANIMATION ===== */
+
+.story-title {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.story-title:hover {
+  transform: scale(1.05);
+}
+
+.story-photos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.story-img {
+  opacity: 0;
+  transform: scale(0.7) translateY(30px);
+}
+
+.story-img.show {
+  animation: popIn 0.8s ease forwards;
+}
+
+@keyframes popIn {
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Mobile stacking */
+@media (max-width: 600px) {
+  .story-photos {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.memory-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.memory-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.memory-text {
+  flex: 1;
+}
+
+.memory-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #e75480;
+  margin-bottom: 10px;
+}
+
+.memory-text p {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.memory-img {
+  width: 260px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.memory-img:hover {
+  transform: scale(1.05);
+}
+
+/* Mobile friendly */
+@media (max-width: 768px) {
+  .memory-item,
+  .memory-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .memory-img {
+    width: 90%;
+  }
+}
+/* Scroll animation base */
+.memory-item {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.memory-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Direction effect */
+.memory-item:not(.reverse) .memory-text {
+  transform: translateX(-40px);
+  transition: transform 0.8s ease;
+}
+
+.memory-item.reverse .memory-text {
+  transform: translateX(40px);
+  transition: transform 0.8s ease;
+}
+
+.memory-item.show .memory-text {
+  transform: translateX(0);
+}
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  width: 15px;
+  height: 15px;
+  background: #ff9ebc;
+  opacity: 0.6;
+  transform: rotate(45deg);
+  animation: floatUp 8s linear infinite;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #ff9ebc;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -7px;
+  left: 0;
+}
+
+.heart::after {
+  left: -7px;
+  top: 0;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(45deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-110vh) rotate(45deg);
+    opacity: 0;
+  }
+}
+/* Memory Lane Layout */
+.memory-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 60px auto;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+/* Reverse row for zig-zag */
+.memory-item.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Text block */
+.memory-text {
+  flex: 1;
+  text-align: left;
+}
+
+.memory-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #e75480;
+  margin-bottom: 10px;
+}
+
+.memory-text p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Image */
+.memory-img {
+  flex: 1;
+  max-width: 350px;
+  width: 100%;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .memory-item,
+  .memory-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .memory-text {
+    text-align: center;
+  }
+}
+body {
+  background:
+    linear-gradient(
+      rgba(255, 230, 240, 0.78),
+      rgba(255, 230, 240, 0.78)
+    ),
+  url("download\ \(3\).jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+.section {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(6px);
+  border-radius: 25px;
+  margin: 40px auto;
+  max-width: 1100px;
+}
+#music-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  padding: 12px 14px;
+  cursor: pointer;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+#music-btn:hover {
+  transform: scale(1.05);
+}
+.gift-video {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 20px;
+  margin: 20px auto 0;
+  display: block;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

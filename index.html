@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Apsu 💗</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&family=Dancing+Script:wght@600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Music -->
+  <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- ================= LANDING PAGE ================= -->
+  <section class="hero" id="landing">
+    <h1>Happy Birthday, Apsu 🌷</h1>
+    <p>
+      Today isn’t just another day…<br>
+      it’s the day <span>you</span> made the world brighter.
+    </p>
+    <button onclick="enterSite()">Come here… 💕</button>
+  </section>
+
+  <!-- ================= MAIN WEBSITE ================= -->
+  <div id="main-site" class="hidden">
+
+    <!-- Story -->
+    <section class="section">
+      <h2 class="story-title" onclick="showStory()">Our Little Story 💕</h2>
+
+      <p>
+        First time when i saw you, you remeber nahhh ky hua tha ? <br>
+        I didnt know that meh is ladki ke sath relationship me aa jaunga <br>
+        Now look at us, You completely changed me , made me something to fall for you everyday.💗<br>
+      </p>
+
+      <div class="story-photos">
+        <img src="img1.jpeg" class="photo hidden story-img">
+        <img src="img2.jpeg" class="photo hidden story-img">
+        <img src="image6.jpeg" class="photo hidden story-img">
+      </div>
+
+      <p>
+        Somewhere between laughter, late talks,<br>
+        and quiet moments —<br>
+        you became my favorite place.
+        <br>
+        <br>
+      <p style="font-family: 'Playfair Display', serif; color: #e75480;">Click the head section babe 💋💗</p>
+      </p>
+    </section>
+    <!-- Memory Lane + Reasons -->
+    <section class="section">
+      <h2>Memory Lane 💗</h2>
+
+      <div class="memory-item">
+        <div class="memory-text">
+          <h3>Your laugh 💫</h3>
+          <p>
+            Your laugh makes everything lighter.<br>
+            Even on my worst days, one sound of it<br>
+            feels like home.
+          </p>
+        </div>
+        <img src="img3.jpeg" class="memory-img">
+      </div>
+
+      <div class="memory-item reverse">
+        <img src="img4.jpeg" class="memory-img">
+        <div class="memory-text">
+          <h3>The way you understand me 💗</h3>
+          <p>
+            Sometimes you understand me<br>
+            even before I say anything.<br>
+            That comfort means more than you know.
+          </p>
+        </div>
+      </div>
+
+      <div class="memory-item">
+        <div class="memory-text">
+          <h3>Being with you 🌷</h3>
+          <p>
+            Being with you feels easy.<br>
+            No pressure, no pretending —<br>
+            just us, naturally.
+          </p>
+        </div>
+        <img src="image7.jpeg" class="memory-img">
+      </div>
+
+    </section>
+
+    <section class="section">
+      <h2>A Little Surprise 🎁</h2>
+
+      <div class="gift" onclick="openGift()">🎁</div>
+
+      <p id="gift-text" class="hidden">
+        Apsu,<br><br>
+        On your birthday, I wish you happiness that lasts,<br>
+        smiles that come easily,<br>
+        and love that never feels heavy.<br><br>
+        You deserve all of it… and more.
+      </p>
+
+      <video id="gift-video" class="hidden" controls playsinline>
+        <source src="video1.mp4" type="video/mp4">
+      </video>
+
+      <h2>For You 💌</h2>
+      <p id="letter"></p>
+    </section>
+    <button id="music-btn" onclick="toggleMusic()">🔊</button>
+
+    <!-- Final -->
+    <section class="final">
+      <h2>One Last Thing…</h2>
+      <p>
+        If I could give you one thing in life,<br>
+        it would be the ability to see yourself<br>
+        the way I see you —<br><br>
+        gentle, beautiful,<br>
+        and worth choosing…<br>
+        every single day.
+      </p>
+
+      <span>
+        Always yours,<br>
+        <b>Himangshu</b><br>
+        3 January 💗
+      </span>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+  <div class="hearts"></div>
+
+</body>
+
+</html>
